@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script>
+{let c=null;try{c=localStorage.getItem('pictoca-site-lang')}catch{}
+const n=(navigator.language||'ko').slice(0,2),l=c||(['ko','en','ja','zh'].includes(n)?n:'en');
+if(l!=='ko'&&['en','ja','zh'].includes(l))location.replace(l+'/support.html'+location.hash)}
+</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>문의 | 픽토카</title>
+<meta name="description" content="픽토카 문의. 궁금한 점은 메일로 보내 주세요.">
+<meta name="theme-color" content="#ffd32e">
+<meta property="og:title" content="문의 | 픽토카">
+<meta property="og:description" content="픽토카 문의. 궁금한 점은 메일로 보내 주세요.">
+<meta property="og:image" content="https://ingstudio.app/pictoca/img/share.png">
+<link rel="alternate" hreflang="ko" href="https://ingstudio.app/pictoca/support.html">
+<link rel="alternate" hreflang="en" href="https://ingstudio.app/pictoca/en/support.html">
+<link rel="alternate" hreflang="ja" href="https://ingstudio.app/pictoca/ja/support.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://ingstudio.app/pictoca/zh/support.html">
+<link rel="icon" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="head">
+<header class="in top">
+  <a class="logo" href="index.html" aria-label="픽토카 처음으로"><img src="img/mark.webp" alt=""><img src="img/word.webp" alt="픽토카"></a>
+  <details class="lang" id="lang"><summary aria-label="페이지 언어: 한국어"><img src="img/flag-ko.webp" alt="">한국어</summary><div><a href="support.html" lang="ko" data-set="ko" aria-current="page"><img src="img/flag-ko.webp" alt="">한국어</a><a href="en/support.html" lang="en" data-set="en"><img src="img/flag-en.webp" alt="">English</a><a href="ja/support.html" lang="ja" data-set="ja"><img src="img/flag-ja.webp" alt="">日本語</a><a href="zh/support.html" lang="zh-Hans" data-set="zh"><img src="img/flag-zh.webp" alt="">中文</a></div></details>
+</header>
+  <div class="in t"><div><h1>문의</h1><p>궁금한 점은 메일로 보내 주세요.</p></div><img src="img/whale.webp" alt=""></div>
+</div>
+<main class="in doc">
+<a class="mail" href="mailto:ingstudio.help@gmail.com">ingstudio.help@gmail.com</a>
+<section>
+<h2>구독 해지</h2>
+<p><a href="https://apps.apple.com/account/subscriptions">Apple 구독 관리</a>나 <a href="https://play.google.com/store/account/subscriptions">Google Play 구독 관리</a>에서 할 수 있어요. 앱을 지워도 구독은 해지되지 않아요. 해지한 뒤에도 배운 단어는 계속 복습할 수 있어요.</p>
+</section>
+<section>
+<h2>환불</h2>
+<p>구매한 스토어에 요청해요. <a href="https://reportaproblem.apple.com/">Apple 환불 요청 페이지</a>나 <a href="https://support.google.com/googleplay/answer/2479637">Google Play 환불 안내</a>를 확인해 주세요.</p>
+</section>
+<section>
+<h2>폰을 바꿨을 때</h2>
+<p>같은 스토어 계정으로 로그인하고 구매 화면에서 “이미 샀어요”를 누르세요. 아이폰과 안드로이드 사이에서는 구매가 옮겨지지 않아요.</p><p>학습 기록은 iCloud 백업이나 Google 백업으로 새 폰에 옮길 수 있어요.</p>
+</section>
+<section>
+<h2>소리가 안 날 때</h2>
+<p>폰의 소리 크기와 무음 설정을 확인하고, 음성 설정에서 배우는 언어의 음성을 받아 주세요.</p>
+</section>
+</main>
+<footer>
+  <div class="in">
+    <span>© 2026 <a href="https://ingstudio.app/">ing studio</a></span>
+    <nav><a href="support.html">문의</a><a href="privacy.html">개인정보 처리방침</a><a href="terms.html">이용약관</a></nav>
+  </div>
+</footer>
+<script>
+{
+const d=document.getElementById('lang');
+d.addEventListener('click',e=>{const a=e.target.closest('[data-set]');if(a)try{localStorage.setItem('pictoca-site-lang',a.dataset.set)}catch{}});
+document.addEventListener('click',e=>{if(!d.contains(e.target))d.open=false});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&d.open){d.open=false;d.querySelector('summary').focus()}});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>お問い合わせ | Pictoca</title>
+<meta name="description" content="Pictoca お問い合わせ. ご質問はメールでお送りください。">
+<meta name="theme-color" content="#ffd32e">
+<meta property="og:title" content="お問い合わせ | Pictoca">
+<meta property="og:description" content="Pictoca お問い合わせ. ご質問はメールでお送りください。">
+<meta property="og:image" content="https://ingstudio.app/pictoca/img/share.png">
+<link rel="alternate" hreflang="ko" href="https://ingstudio.app/pictoca/support.html">
+<link rel="alternate" hreflang="en" href="https://ingstudio.app/pictoca/en/support.html">
+<link rel="alternate" hreflang="ja" href="https://ingstudio.app/pictoca/ja/support.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://ingstudio.app/pictoca/zh/support.html">
+<link rel="icon" href="../img/icon-192.png">
+<link rel="apple-touch-icon" href="../img/icon-180.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="head">
+<header class="in top">
+  <a class="logo" href="index.html" aria-label="Pictocaトップへ"><img src="../img/mark.webp" alt=""><img src="../img/word-en.webp" alt="Pictoca"></a>
+  <details class="lang" id="lang"><summary aria-label="ページの言語: 日本語"><img src="../img/flag-ja.webp" alt="">日本語</summary><div><a href="../support.html" lang="ko" data-set="ko"><img src="../img/flag-ko.webp" alt="">한국어</a><a href="../en/support.html" lang="en" data-set="en"><img src="../img/flag-en.webp" alt="">English</a><a href="../ja/support.html" lang="ja" data-set="ja" aria-current="page"><img src="../img/flag-ja.webp" alt="">日本語</a><a href="../zh/support.html" lang="zh-Hans" data-set="zh"><img src="../img/flag-zh.webp" alt="">中文</a></div></details>
+</header>
+  <div class="in t"><div><h1>お問い合わせ</h1><p>ご質問はメールでお送りください。</p></div><img src="../img/whale.webp" alt=""></div>
+</div>
+<main class="in doc">
+<a class="mail" href="mailto:ingstudio.help@gmail.com">ingstudio.help@gmail.com</a>
+<section>
+<h2>月額プランの解約</h2>
+<p><a href="https://apps.apple.com/account/subscriptions">Appleのサブスクリプション管理</a>または<a href="https://play.google.com/store/account/subscriptions">Google Playの定期購入</a>で解約できます。アプリを削除しても解約にはなりません。解約したあとも、学んだ単語の復習は続けられます。</p>
+</section>
+<section>
+<h2>返金</h2>
+<p>購入したストアにお申し込みください。<a href="https://reportaproblem.apple.com/">Appleの返金リクエストページ</a>または<a href="https://support.google.com/googleplay/answer/2479637">Google Playの払い戻し案内</a>をご確認ください。</p>
+</section>
+<section>
+<h2>機種変更をしたとき</h2>
+<p>同じストアのアカウントでログインし、購入画面の「購入済みの方」をタップしてください。iPhoneとAndroidの間で購入を引き継ぐことはできません。</p><p>学習の記録は、iCloudまたはGoogleのバックアップで新しい端末に移せます。</p>
+</section>
+<section>
+<h2>音が出ないとき</h2>
+<p>音量とマナーモードを確認し、端末の音声設定で学ぶ言語の音声をダウンロードしてください。</p>
+</section>
+</main>
+<footer>
+  <div class="in">
+    <span>© 2026 <a href="https://ingstudio.app/">ing studio</a></span>
+    <nav><a href="support.html">お問い合わせ</a><a href="privacy.html">プライバシーポリシー</a><a href="terms.html">利用規約</a></nav>
+  </div>
+</footer>
+<script>
+{
+const d=document.getElementById('lang');
+d.addEventListener('click',e=>{const a=e.target.closest('[data-set]');if(a)try{localStorage.setItem('pictoca-site-lang',a.dataset.set)}catch{}});
+document.addEventListener('click',e=>{if(!d.contains(e.target))d.open=false});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&d.open){d.open=false;d.querySelector('summary').focus()}});
+}
+</script>
+</body>
+</html>

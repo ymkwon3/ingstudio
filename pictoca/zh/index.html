@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pictoca</title>
+<meta name="description" content="Pictoca是看图学外语单词的应用。每天学5个韩语、英语、日语或中文单词。">
+<meta name="theme-color" content="#ffd32e">
+<meta property="og:title" content="Pictoca">
+<meta property="og:description" content="Pictoca是看图学外语单词的应用。每天学5个韩语、英语、日语或中文单词。">
+<meta property="og:image" content="https://ingstudio.app/pictoca/img/share.png">
+<link rel="alternate" hreflang="ko" href="https://ingstudio.app/pictoca/index.html">
+<link rel="alternate" hreflang="en" href="https://ingstudio.app/pictoca/en/index.html">
+<link rel="alternate" hreflang="ja" href="https://ingstudio.app/pictoca/ja/index.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://ingstudio.app/pictoca/zh/index.html">
+<link rel="icon" href="../img/icon-192.png">
+<link rel="apple-touch-icon" href="../img/icon-180.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="hero">
+<header class="in top">
+  <a class="logo" href="index.html" aria-label="Pictoca首页"><img src="../img/mark.webp" alt=""><img src="../img/word-en.webp" alt="Pictoca"></a>
+  <details class="lang" id="lang"><summary aria-label="页面语言: 中文"><img src="../img/flag-zh.webp" alt="">中文</summary><div><a href="../index.html" lang="ko" data-set="ko"><img src="../img/flag-ko.webp" alt="">한국어</a><a href="../en/index.html" lang="en" data-set="en"><img src="../img/flag-en.webp" alt="">English</a><a href="../ja/index.html" lang="ja" data-set="ja"><img src="../img/flag-ja.webp" alt="">日本語</a><a href="../zh/index.html" lang="zh-Hans" data-set="zh" aria-current="page"><img src="../img/flag-zh.webp" alt="">中文</a></div></details>
+</header>
+  <div class="in main">
+    <div>
+      <h1>看图学会<br>第一批外语单词</h1>
+      <p class="lead">韩语、英语、日语、中文，每天学5个新单词。</p>
+      <p class="soon">即将上线。</p>
+    </div>
+    <div class="play">
+      <div class="deck">
+        <span class="b1"></span><span class="b2"></span>
+        <span class="front"><img src="../img/dog.webp" alt="狗" id="pic"><b class="word" id="word" lang="ko" aria-live="polite">개</b></span>
+      </div>
+      <div class="langs" id="langs" role="group" aria-label="单词的语言"><button type="button" data-l="ko" aria-pressed="true"><img src="../img/flag-ko.webp" alt="">韩语</button><button type="button" data-l="en" aria-pressed="false"><img src="../img/flag-en.webp" alt="">英语</button><button type="button" data-l="ja" aria-pressed="false"><img src="../img/flag-ja.webp" alt="">日语</button><button type="button" data-l="zh" aria-pressed="false"><img src="../img/flag-zh.webp" alt="">中文</button></div>
+      <button type="button" class="turn" id="turn">换一张图片</button>
+    </div>
+  </div>
+</div>
+
+<main>
+<section class="how">
+  <div class="in">
+    <h2>每个单词见三次</h2>
+    <ol class="steps">
+<li><div class="phone"><img src="../img/screen-meet-zh.webp" alt="显示苹果图片和单词的应用画面"></div><h3>认识</h3><p>看图片和文字，听发音。</p></li>
+<li><div class="phone"><img src="../img/screen-pick-zh.webp" alt="从四张图片中选出球的应用画面"></div><h3>听音选图</h3><p>选出和声音对应的图片。</p></li>
+<li><div class="phone"><img src="../img/screen-recall-zh.webp" alt="只显示太阳图片的应用画面"></div><h3>回想</h3><p>只看图片，说出单词。</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="wall">
+  <div class="in"><h2>1,000个图片单词</h2></div>
+<div class="row" aria-hidden="true"><img src="../img/dog.webp" alt="" loading="lazy"><img src="../img/kimchi.webp" alt="" loading="lazy"><img src="../img/airplane.webp" alt="" loading="lazy"><img src="../img/cake.webp" alt="" loading="lazy"><img src="../img/elephant.webp" alt="" loading="lazy"><img src="../img/ball.webp" alt="" loading="lazy"><img src="../img/flower.webp" alt="" loading="lazy"><img src="../img/camera.webp" alt="" loading="lazy"><img src="../img/run.webp" alt="" loading="lazy"><img src="../img/cat.webp" alt="" loading="lazy"><img src="../img/bicycle.webp" alt="" loading="lazy"><img src="../img/sun.webp" alt="" loading="lazy"></div>
+<div class="row" aria-hidden="true"><img src="../img/penguin.webp" alt="" loading="lazy"><img src="../img/strawberry.webp" alt="" loading="lazy"><img src="../img/house.webp" alt="" loading="lazy"><img src="../img/laugh.webp" alt="" loading="lazy"><img src="../img/guitar.webp" alt="" loading="lazy"><img src="../img/banana.webp" alt="" loading="lazy"><img src="../img/rabbit.webp" alt="" loading="lazy"><img src="../img/star.webp" alt="" loading="lazy"><img src="../img/ice-cream.webp" alt="" loading="lazy"><img src="../img/train.webp" alt="" loading="lazy"><img src="../img/sleep.webp" alt="" loading="lazy"><img src="../img/avocado.webp" alt="" loading="lazy"><img src="../img/balloon.webp" alt="" loading="lazy"></div>
+</section>
+
+<section class="price" id="price">
+  <div class="in">
+    <h2>前30个单词免费</h2>
+    <dl>
+<div><dt>免费</dt><dd>30个单词</dd></div>
+<div><dt>包月</dt><dd>全部1,000个单词。每月自动续费，可随时取消</dd></div>
+<div><dt>永久使用</dt><dd>全部1,000个单词。只需付费一次</dd></div>
+    </dl>
+    <p class="note">价格以您所在地区的应用商店显示为准。没有广告，无需注册。</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="in">
+    <span>© 2026 <a href="https://ingstudio.app/">ing studio</a></span>
+    <nav><a href="support.html">联系我们</a><a href="privacy.html">隐私政策</a><a href="terms.html">使用条款</a></nav>
+  </div>
+</footer>
+<script>
+{
+const d=document.getElementById('lang');
+d.addEventListener('click',e=>{const a=e.target.closest('[data-set]');if(a)try{localStorage.setItem('pictoca-site-lang',a.dataset.set)}catch{}});
+document.addEventListener('click',e=>{if(!d.contains(e.target))d.open=false});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&d.open){d.open=false;d.querySelector('summary').focus()}});
+}
+</script>
+<script>
+{
+const W=[["dog", "개", "いぬ", "狗"], ["apple", "사과", "りんご", "苹果"], ["whale", "고래", "くじら", "鲸鱼"], ["umbrella", "우산", "かさ", "雨伞"], ["strawberry", "딸기", "いちご", "草莓"], ["train", "기차", "きしゃ", "火车"]];
+const L=['en','ko','ja','zh'],$=i=>document.getElementById(i);
+let n=0,l='ko';
+const pop=e=>{e.classList.remove('pop');void e.offsetWidth;e.classList.add('pop')};
+const word=()=>{const w=$('word');w.lang=l;w.textContent=W[n][L.indexOf(l)]};
+W.forEach(w=>{new Image().src='../img/'+w[0]+'.webp'});
+$('langs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;l=b.dataset.l;
+  for(const x of $('langs').children)x.setAttribute('aria-pressed',x===b);word();pop($('word'))});
+$('turn').addEventListener('click',()=>{n=(n+1)%W.length;$('pic').src='../img/'+W[n][0]+'.webp';$('pic').alt=W[n][3];word();pop($('pic'))});
+}
+</script>
+</body>
+</html>

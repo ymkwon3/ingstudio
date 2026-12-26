@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<script>
+{let c=null;try{c=localStorage.getItem('pictoca-site-lang')}catch{}
+const n=(navigator.language||'ko').slice(0,2),l=c||(['ko','en','ja','zh'].includes(n)?n:'en');
+if(l!=='ko'&&['en','ja','zh'].includes(l))location.replace(l+'/index.html'+location.hash)}
+</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>픽토카</title>
+<meta name="description" content="그림으로 외국어 단어를 배우는 앱 픽토카예요. 한국어, 영어, 일본어, 중국어 단어를 하루 5개씩 배워요.">
+<meta name="theme-color" content="#ffd32e">
+<meta property="og:title" content="픽토카">
+<meta property="og:description" content="그림으로 외국어 단어를 배우는 앱 픽토카예요. 한국어, 영어, 일본어, 중국어 단어를 하루 5개씩 배워요.">
+<meta property="og:image" content="https://ingstudio.app/pictoca/img/share.png">
+<link rel="alternate" hreflang="ko" href="https://ingstudio.app/pictoca/index.html">
+<link rel="alternate" hreflang="en" href="https://ingstudio.app/pictoca/en/index.html">
+<link rel="alternate" hreflang="ja" href="https://ingstudio.app/pictoca/ja/index.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://ingstudio.app/pictoca/zh/index.html">
+<link rel="icon" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="hero">
+<header class="in top">
+  <a class="logo" href="index.html" aria-label="픽토카 처음으로"><img src="img/mark.webp" alt=""><img src="img/word.webp" alt="픽토카"></a>
+  <details class="lang" id="lang"><summary aria-label="페이지 언어: 한국어"><img src="img/flag-ko.webp" alt="">한국어</summary><div><a href="index.html" lang="ko" data-set="ko" aria-current="page"><img src="img/flag-ko.webp" alt="">한국어</a><a href="en/index.html" lang="en" data-set="en"><img src="img/flag-en.webp" alt="">English</a><a href="ja/index.html" lang="ja" data-set="ja"><img src="img/flag-ja.webp" alt="">日本語</a><a href="zh/index.html" lang="zh-Hans" data-set="zh"><img src="img/flag-zh.webp" alt="">中文</a></div></details>
+</header>
+  <div class="in main">
+    <div>
+      <h1>그림으로 배우는 첫 외국어</h1>
+      <p class="lead">한국어, 영어, 일본어, 중국어 단어를 하루 5개씩 배워요.</p>
+      <p class="soon">출시를 준비하고 있어요.</p>
+    </div>
+    <div class="play">
+      <div class="deck">
+        <span class="b1"></span><span class="b2"></span>
+        <span class="front"><img src="img/dog.webp" alt="개" id="pic"><b class="word" id="word" lang="en" aria-live="polite">dog</b></span>
+      </div>
+      <div class="langs" id="langs" role="group" aria-label="단어를 볼 언어"><button type="button" data-l="en" aria-pressed="true"><img src="img/flag-en.webp" alt="">영어</button><button type="button" data-l="ja" aria-pressed="false"><img src="img/flag-ja.webp" alt="">일본어</button><button type="button" data-l="zh" aria-pressed="false"><img src="img/flag-zh.webp" alt="">중국어</button><button type="button" data-l="ko" aria-pressed="false"><img src="img/flag-ko.webp" alt="">한국어</button></div>
+      <button type="button" class="turn" id="turn">다른 그림 보기</button>
+    </div>
+  </div>
+</div>
+
+<main>
+<section class="how">
+  <div class="in">
+    <h2>단어 하나를 세 번 만나요</h2>
+    <ol class="steps">
+<li><div class="phone"><img src="img/screen-meet.webp" alt="사과 그림과 단어가 나온 앱 화면"></div><h3>만나기</h3><p>그림과 글자, 소리를 함께 만나요.</p></li>
+<li><div class="phone"><img src="img/screen-pick.webp" alt="네 그림 가운데 공을 고른 앱 화면"></div><h3>듣고 고르기</h3><p>소리에 맞는 그림을 골라요.</p></li>
+<li><div class="phone"><img src="img/screen-recall.webp" alt="해 그림만 보고 단어를 떠올리는 앱 화면"></div><h3>떠올리기</h3><p>그림만 보고 단어를 말해 봐요.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="wall">
+  <div class="in"><h2>그림 단어 1,000개</h2></div>
+<div class="row" aria-hidden="true"><img src="img/dog.webp" alt="" loading="lazy"><img src="img/kimchi.webp" alt="" loading="lazy"><img src="img/airplane.webp" alt="" loading="lazy"><img src="img/cake.webp" alt="" loading="lazy"><img src="img/elephant.webp" alt="" loading="lazy"><img src="img/ball.webp" alt="" loading="lazy"><img src="img/flower.webp" alt="" loading="lazy"><img src="img/camera.webp" alt="" loading="lazy"><img src="img/run.webp" alt="" loading="lazy"><img src="img/cat.webp" alt="" loading="lazy"><img src="img/bicycle.webp" alt="" loading="lazy"><img src="img/sun.webp" alt="" loading="lazy"></div>
+<div class="row" aria-hidden="true"><img src="img/penguin.webp" alt="" loading="lazy"><img src="img/strawberry.webp" alt="" loading="lazy"><img src="img/house.webp" alt="" loading="lazy"><img src="img/laugh.webp" alt="" loading="lazy"><img src="img/guitar.webp" alt="" loading="lazy"><img src="img/banana.webp" alt="" loading="lazy"><img src="img/rabbit.webp" alt="" loading="lazy"><img src="img/star.webp" alt="" loading="lazy"><img src="img/ice-cream.webp" alt="" loading="lazy"><img src="img/train.webp" alt="" loading="lazy"><img src="img/sleep.webp" alt="" loading="lazy"><img src="img/avocado.webp" alt="" loading="lazy"><img src="img/balloon.webp" alt="" loading="lazy"></div>
+</section>
+
+<section class="price" id="price">
+  <div class="in">
+    <h2>처음 30개는 무료예요</h2>
+    <dl>
+<div><dt>무료</dt><dd>단어 30개</dd><dd class="won">0원</dd></div>
+<div><dt>월 구독</dt><dd>단어 1,000개 모두. 매달 자동 결제, 언제든 해지</dd><dd class="won">4,900원<small> / 월</small></dd></div>
+<div><dt>평생 이용권</dt><dd>단어 1,000개 모두. 한 번만 결제</dd><dd class="won">29,000원</dd></div>
+    </dl>
+    <p class="note">광고와 회원가입은 없어요.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="in">
+    <span>© 2026 <a href="https://ingstudio.app/">ing studio</a></span>
+    <nav><a href="support.html">문의</a><a href="privacy.html">개인정보 처리방침</a><a href="terms.html">이용약관</a></nav>
+  </div>
+</footer>
+<script>
+{
+const d=document.getElementById('lang');
+d.addEventListener('click',e=>{const a=e.target.closest('[data-set]');if(a)try{localStorage.setItem('pictoca-site-lang',a.dataset.set)}catch{}});
+document.addEventListener('click',e=>{if(!d.contains(e.target))d.open=false});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&d.open){d.open=false;d.querySelector('summary').focus()}});
+}
+</script>
+<script>
+{
+const W=[["dog", "개", "いぬ", "狗"], ["apple", "사과", "りんご", "苹果"], ["whale", "고래", "くじら", "鲸鱼"], ["umbrella", "우산", "かさ", "雨伞"], ["strawberry", "딸기", "いちご", "草莓"], ["train", "기차", "きしゃ", "火车"]];
+const L=['en','ko','ja','zh'],$=i=>document.getElementById(i);
+let n=0,l='en';
+const pop=e=>{e.classList.remove('pop');void e.offsetWidth;e.classList.add('pop')};
+const word=()=>{const w=$('word');w.lang=l;w.textContent=W[n][L.indexOf(l)]};
+W.forEach(w=>{new Image().src='img/'+w[0]+'.webp'});
+$('langs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;l=b.dataset.l;
+  for(const x of $('langs').children)x.setAttribute('aria-pressed',x===b);word();pop($('word'))});
+$('turn').addEventListener('click',()=>{n=(n+1)%W.length;$('pic').src='img/'+W[n][0]+'.webp';$('pic').alt=W[n][1];word();pop($('pic'))});
+}
+</script>
+</body>
+</html>
