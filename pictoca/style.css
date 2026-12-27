@@ -15,6 +15,7 @@
 html{scroll-behavior:smooth;scroll-padding-top:24px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--cream);color:var(--ink);font:500 17px/1.7 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
 body:lang(ja){font-family:"Hiragino Sans","Noto Sans JP","Yu Gothic",Meiryo,sans-serif;word-break:auto-phrase}
+.head h1:lang(ja){word-break:keep-all}
 body:lang(zh){font-family:"PingFang SC","Noto Sans SC","Microsoft YaHei",sans-serif;word-break:normal}
 body:lang(zh) :is(h1,h2,h3,dt,.won){font-weight:700}
 body:not(:lang(ko)) .hero h1{font-size:clamp(36px,5.2vw,64px)}
