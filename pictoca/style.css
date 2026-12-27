@@ -134,6 +134,7 @@ footer a:focus-visible{outline-color:var(--yellow)}
   .doc{padding-block:40px 72px}
 }
 @media(max-width:620px){
+  .head h1:lang(ja){font-size:clamp(26px,8vw,34px)}
   body{font-size:16px}
   .top{padding-block:14px}.logo img:first-child{width:38px}.logo img:last-child{width:70px}
   .word{font-size:43px}.langs{gap:2px}
