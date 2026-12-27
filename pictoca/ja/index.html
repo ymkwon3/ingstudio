@@ -4,15 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Pictoca</title>
-<meta name="description" content="Pictocaは、絵で外国語の単語を学ぶアプリです。韓国語、英語、日本語、中国語の単語を1日5語ずつ学びます。">
+<meta name="description" content="Pictocaは、絵で外国語の単語を学ぶアプリです。韓国語、英語、日本語の単語を1日5語ずつ学びます。">
 <meta name="theme-color" content="#ffd32e">
 <meta property="og:title" content="Pictoca">
-<meta property="og:description" content="Pictocaは、絵で外国語の単語を学ぶアプリです。韓国語、英語、日本語、中国語の単語を1日5語ずつ学びます。">
+<meta property="og:description" content="Pictocaは、絵で外国語の単語を学ぶアプリです。韓国語、英語、日本語の単語を1日5語ずつ学びます。">
 <meta property="og:image" content="https://ingstudio.app/pictoca/img/share.png">
 <link rel="alternate" hreflang="ko" href="https://ingstudio.app/pictoca/index.html">
 <link rel="alternate" hreflang="en" href="https://ingstudio.app/pictoca/en/index.html">
 <link rel="alternate" hreflang="ja" href="https://ingstudio.app/pictoca/ja/index.html">
-<link rel="alternate" hreflang="zh-Hans" href="https://ingstudio.app/pictoca/zh/index.html">
 <link rel="icon" href="../img/icon-192.png">
 <link rel="apple-touch-icon" href="../img/icon-180.png">
 <link rel="stylesheet" href="../style.css">
@@ -21,12 +20,12 @@
 <div class="hero">
 <header class="in top">
   <a class="logo" href="index.html" aria-label="Pictocaトップへ"><img src="../img/mark.webp" alt=""><img src="../img/word-en.webp" alt="Pictoca"></a>
-  <details class="lang" id="lang"><summary aria-label="ページの言語: 日本語"><img src="../img/flag-ja.webp" alt="">日本語</summary><div><a href="../index.html" lang="ko" data-set="ko"><img src="../img/flag-ko.webp" alt="">한국어</a><a href="../en/index.html" lang="en" data-set="en"><img src="../img/flag-en.webp" alt="">English</a><a href="../ja/index.html" lang="ja" data-set="ja" aria-current="page"><img src="../img/flag-ja.webp" alt="">日本語</a><a href="../zh/index.html" lang="zh-Hans" data-set="zh"><img src="../img/flag-zh.webp" alt="">中文</a></div></details>
+  <details class="lang" id="lang"><summary aria-label="ページの言語: 日本語"><img src="../img/flag-ja.webp" alt="">日本語</summary><div><a href="../index.html" lang="ko" data-set="ko"><img src="../img/flag-ko.webp" alt="">한국어</a><a href="../en/index.html" lang="en" data-set="en"><img src="../img/flag-en.webp" alt="">English</a><a href="../ja/index.html" lang="ja" data-set="ja" aria-current="page"><img src="../img/flag-ja.webp" alt="">日本語</a></div></details>
 </header>
   <div class="in main">
     <div>
       <h1>絵でおぼえる<wbr>はじめての<wbr>外国語</h1>
-      <p class="lead">韓国語、英語、日本語、中国語の単語を1日5語ずつ学びます。</p>
+      <p class="lead">韓国語、英語、日本語の単語を1日5語ずつ学びます。</p>
       <p class="soon">リリース準備中です。</p>
     </div>
     <div class="play">
@@ -34,7 +33,7 @@
         <span class="b1"></span><span class="b2"></span>
         <span class="front"><img src="../img/dog.webp" alt="いぬ" id="pic"><b class="word" id="word" lang="ko" aria-live="polite">개</b></span>
       </div>
-      <div class="langs" id="langs" role="group" aria-label="単語を表示する言語"><button type="button" data-l="ko" aria-pressed="true"><img src="../img/flag-ko.webp" alt="">韓国語</button><button type="button" data-l="en" aria-pressed="false"><img src="../img/flag-en.webp" alt="">英語</button><button type="button" data-l="zh" aria-pressed="false"><img src="../img/flag-zh.webp" alt="">中国語</button><button type="button" data-l="ja" aria-pressed="false"><img src="../img/flag-ja.webp" alt="">日本語</button></div>
+      <div class="langs" id="langs" role="group" aria-label="単語を表示する言語"><button type="button" data-l="ko" aria-pressed="true"><img src="../img/flag-ko.webp" alt="">韓国語</button><button type="button" data-l="en" aria-pressed="false"><img src="../img/flag-en.webp" alt="">英語</button><button type="button" data-l="ja" aria-pressed="false"><img src="../img/flag-ja.webp" alt="">日本語</button></div>
       <button type="button" class="turn" id="turn">ほかの絵を見る</button>
     </div>
   </div>
@@ -87,8 +86,8 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&d.open){d.open=fals
 </script>
 <script>
 {
-const W=[["dog", "개", "いぬ", "狗"], ["apple", "사과", "りんご", "苹果"], ["whale", "고래", "くじら", "鲸鱼"], ["umbrella", "우산", "かさ", "雨伞"], ["strawberry", "딸기", "いちご", "草莓"], ["train", "기차", "きしゃ", "火车"]];
-const L=['en','ko','ja','zh'],$=i=>document.getElementById(i);
+const W=[["dog", "개", "いぬ"], ["apple", "사과", "りんご"], ["whale", "고래", "くじら"], ["umbrella", "우산", "かさ"], ["strawberry", "딸기", "いちご"], ["train", "기차", "きしゃ"]];
+const L=["en", "ko", "ja"],$=i=>document.getElementById(i);
 let n=0,l='ko';
 const pop=e=>{e.classList.remove('pop');void e.offsetWidth;e.classList.add('pop')};
 const word=()=>{const w=$('word');w.lang=l;w.textContent=W[n][L.indexOf(l)]};

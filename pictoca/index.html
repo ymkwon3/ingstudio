@@ -4,20 +4,19 @@
 <meta charset="utf-8">
 <script>
 {let c=null;try{c=localStorage.getItem('pictoca-site-lang')}catch{}
-const n=(navigator.language||'ko').slice(0,2),l=c||(['ko','en','ja','zh'].includes(n)?n:'en');
-if(l!=='ko'&&['en','ja','zh'].includes(l))location.replace(l+'/index.html'+location.hash)}
+const on=["ko", "en", "ja"],l=on.includes(c)?c:(navigator.languages||[navigator.language||'ko']).map(x=>x.slice(0,2)).find(x=>on.includes(x))||'en';
+if(l!=='ko')location.replace(l+'/index.html'+location.hash)}
 </script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>픽토카</title>
-<meta name="description" content="그림으로 외국어 단어를 배우는 앱 픽토카예요. 한국어, 영어, 일본어, 중국어 단어를 하루 5개씩 배워요.">
+<meta name="description" content="그림으로 외국어 단어를 배우는 앱 픽토카예요. 한국어, 영어, 일본어 단어를 하루 5개씩 배워요.">
 <meta name="theme-color" content="#ffd32e">
 <meta property="og:title" content="픽토카">
-<meta property="og:description" content="그림으로 외국어 단어를 배우는 앱 픽토카예요. 한국어, 영어, 일본어, 중국어 단어를 하루 5개씩 배워요.">
+<meta property="og:description" content="그림으로 외국어 단어를 배우는 앱 픽토카예요. 한국어, 영어, 일본어 단어를 하루 5개씩 배워요.">
 <meta property="og:image" content="https://ingstudio.app/pictoca/img/share.png">
 <link rel="alternate" hreflang="ko" href="https://ingstudio.app/pictoca/index.html">
 <link rel="alternate" hreflang="en" href="https://ingstudio.app/pictoca/en/index.html">
 <link rel="alternate" hreflang="ja" href="https://ingstudio.app/pictoca/ja/index.html">
-<link rel="alternate" hreflang="zh-Hans" href="https://ingstudio.app/pictoca/zh/index.html">
 <link rel="icon" href="img/icon-192.png">
 <link rel="apple-touch-icon" href="img/icon-180.png">
 <link rel="stylesheet" href="style.css">
@@ -26,12 +25,12 @@ if(l!=='ko'&&['en','ja','zh'].includes(l))location.replace(l+'/index.html'+locat
 <div class="hero">
 <header class="in top">
   <a class="logo" href="index.html" aria-label="픽토카 처음으로"><img src="img/mark.webp" alt=""><img src="img/word.webp" alt="픽토카"></a>
-  <details class="lang" id="lang"><summary aria-label="페이지 언어: 한국어"><img src="img/flag-ko.webp" alt="">한국어</summary><div><a href="index.html" lang="ko" data-set="ko" aria-current="page"><img src="img/flag-ko.webp" alt="">한국어</a><a href="en/index.html" lang="en" data-set="en"><img src="img/flag-en.webp" alt="">English</a><a href="ja/index.html" lang="ja" data-set="ja"><img src="img/flag-ja.webp" alt="">日本語</a><a href="zh/index.html" lang="zh-Hans" data-set="zh"><img src="img/flag-zh.webp" alt="">中文</a></div></details>
+  <details class="lang" id="lang"><summary aria-label="페이지 언어: 한국어"><img src="img/flag-ko.webp" alt="">한국어</summary><div><a href="index.html" lang="ko" data-set="ko" aria-current="page"><img src="img/flag-ko.webp" alt="">한국어</a><a href="en/index.html" lang="en" data-set="en"><img src="img/flag-en.webp" alt="">English</a><a href="ja/index.html" lang="ja" data-set="ja"><img src="img/flag-ja.webp" alt="">日本語</a></div></details>
 </header>
   <div class="in main">
     <div>
       <h1>그림으로 배우는 첫 외국어</h1>
-      <p class="lead">한국어, 영어, 일본어, 중국어 단어를 하루 5개씩 배워요.</p>
+      <p class="lead">한국어, 영어, 일본어 단어를 하루 5개씩 배워요.</p>
       <p class="soon">출시를 준비하고 있어요.</p>
     </div>
     <div class="play">
@@ -39,7 +38,7 @@ if(l!=='ko'&&['en','ja','zh'].includes(l))location.replace(l+'/index.html'+locat
         <span class="b1"></span><span class="b2"></span>
         <span class="front"><img src="img/dog.webp" alt="개" id="pic"><b class="word" id="word" lang="en" aria-live="polite">dog</b></span>
       </div>
-      <div class="langs" id="langs" role="group" aria-label="단어를 볼 언어"><button type="button" data-l="en" aria-pressed="true"><img src="img/flag-en.webp" alt="">영어</button><button type="button" data-l="ja" aria-pressed="false"><img src="img/flag-ja.webp" alt="">일본어</button><button type="button" data-l="zh" aria-pressed="false"><img src="img/flag-zh.webp" alt="">중국어</button><button type="button" data-l="ko" aria-pressed="false"><img src="img/flag-ko.webp" alt="">한국어</button></div>
+      <div class="langs" id="langs" role="group" aria-label="단어를 볼 언어"><button type="button" data-l="en" aria-pressed="true"><img src="img/flag-en.webp" alt="">영어</button><button type="button" data-l="ja" aria-pressed="false"><img src="img/flag-ja.webp" alt="">일본어</button><button type="button" data-l="ko" aria-pressed="false"><img src="img/flag-ko.webp" alt="">한국어</button></div>
       <button type="button" class="turn" id="turn">다른 그림 보기</button>
     </div>
   </div>
@@ -92,8 +91,8 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&d.open){d.open=fals
 </script>
 <script>
 {
-const W=[["dog", "개", "いぬ", "狗"], ["apple", "사과", "りんご", "苹果"], ["whale", "고래", "くじら", "鲸鱼"], ["umbrella", "우산", "かさ", "雨伞"], ["strawberry", "딸기", "いちご", "草莓"], ["train", "기차", "きしゃ", "火车"]];
-const L=['en','ko','ja','zh'],$=i=>document.getElementById(i);
+const W=[["dog", "개", "いぬ"], ["apple", "사과", "りんご"], ["whale", "고래", "くじら"], ["umbrella", "우산", "かさ"], ["strawberry", "딸기", "いちご"], ["train", "기차", "きしゃ"]];
+const L=["en", "ko", "ja"],$=i=>document.getElementById(i);
 let n=0,l='en';
 const pop=e=>{e.classList.remove('pop');void e.offsetWidth;e.classList.add('pop')};
 const word=()=>{const w=$('word');w.lang=l;w.textContent=W[n][L.indexOf(l)]};
